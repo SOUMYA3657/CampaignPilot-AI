@@ -1,0 +1,23 @@
+digraph G {
+ graph [bgcolor="#F5F8FC",pad=.35,nodesep=.26,ranksep=.4,labelloc=t,labeljust=l,fontname="DejaVu Sans Bold",fontsize=18,fontcolor="#102442",label="02    Evidence retrieval\l "]
+ node [shape=box,style="rounded,filled",fillcolor="white",color="#C4D3E5",fontname="DejaVu Sans",fontcolor="#122641",fontsize=12,margin=".19,.13"]
+ edge [color="#6886A3",arrowsize=.65]
+n0 [label="Request + decision date" fillcolor="#15385C",fontcolor="white"]
+n1 [label="Campaign ID" ]
+n2 [label="Case ID" ]
+n3 [label="Campaign brief" ]
+n4 [label="Ad catalog" ]
+n5 [label="Eligible and reference scopes" ]
+n6 [label="Delivery IDs" ]
+n7 [label="Ad limits" ]
+n8 [label="Outcome snapshots" ]
+n9 [label="Secondary reports" ]
+n10 [label="Test arms + video segments" ]
+n11 [label="Cutoff-aware evidence" fillcolor="#C8F2E8"]
+n0 -> n1 -> n3 -> n11
+n1 -> n4 -> n11
+n0 -> n2 -> n5 -> n6 -> n8 -> n11
+n5 -> n7 -> n11
+n6 -> n9 -> n11
+n6 -> n10 -> n11
+}

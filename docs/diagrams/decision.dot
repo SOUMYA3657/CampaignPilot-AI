@@ -1,0 +1,17 @@
+digraph G {
+ graph [bgcolor="#F5F8FC",pad=.35,nodesep=.26,ranksep=.4,labelloc=t,labeljust=l,fontname="DejaVu Sans Bold",fontsize=18,fontcolor="#102442",label="04    Spending decisions\l "]
+ node [shape=box,style="rounded,filled",fillcolor="white",color="#C4D3E5",fontname="DejaVu Sans",fontcolor="#122641",fontsize=12,margin=".19,.13"]
+ edge [color="#6886A3",arrowsize=.65]
+n0 [label="Candidate delivery" fillcolor="#15385C",fontcolor="white"]
+n1 [label="Client ad + eligible scope" ]
+n2 [label="Settled outcome + secondary limit" ]
+n3 [label="Hold unsupported spend" fillcolor="#FFE6B7"]
+n4 [label="Rank by objective per dollar" fillcolor="#C8F2E8"]
+n5 [label="Apply ad and scope limits" ]
+n6 [label="Apply shared caps and\nplacement checks" ]
+n7 [label="Rollout and remaining funds" fillcolor="#15385C",fontcolor="white"]
+n8 [label="Proposed test cost\nchecked separately" ]
+n0 -> n1 -> n2 -> n4 -> n5 -> n6 -> n7 -> n8
+n1 -> n3 -> n7
+n2 -> n3
+}

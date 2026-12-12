@@ -1,0 +1,20 @@
+digraph G {
+ graph [bgcolor="#F5F8FC",pad=.35,nodesep=.26,ranksep=.4,labelloc=t,labeljust=l,fontname="DejaVu Sans Bold",fontsize=18,fontcolor="#102442",label="05    Run and evaluation\l "]
+ node [shape=box,style="rounded,filled",fillcolor="white",color="#C4D3E5",fontname="DejaVu Sans",fontcolor="#122641",fontsize=12,margin=".19,.13"]
+ edge [color="#6886A3",arrowsize=.65]
+n0 [label="Request" fillcolor="#15385C",fontcolor="white"]
+n1 [label="Cached base trace" ]
+n2 [label="New model-assisted plan" ]
+n3 [label="Refine decision" fillcolor="#C8F2E8"]
+n4 [label="Check funding evidence,\ncaps and comparison arms" ]
+n5 [label="Fail on invalid plan" fillcolor="#FFE6B7"]
+n6 [label="Record pass or review" ]
+n7 [label="Check CSV IDs and arrays" ]
+n8 [label="Predictions CSV" fillcolor="#15385C",fontcolor="white"]
+n9 [label="Evaluation, traces and usage" fillcolor="#15385C",fontcolor="white"]
+n10 [label="Local code archive" ]
+n0 -> n1 -> n3 -> n4 -> n5
+n0 -> n2 -> n3
+n4 -> n6 -> n7 -> n8
+n7 -> n9 -> n10
+}

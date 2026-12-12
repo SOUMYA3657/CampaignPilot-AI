@@ -1,0 +1,21 @@
+digraph G {
+ graph [bgcolor="#F5F8FC",pad=.35,nodesep=.26,ranksep=.4,labelloc=t,labeljust=l,fontname="DejaVu Sans Bold",fontsize=18,fontcolor="#102442",label="03    Visual evidence\l "]
+ node [shape=box,style="rounded,filled",fillcolor="white",color="#C4D3E5",fontname="DejaVu Sans",fontcolor="#122641",fontsize=12,margin=".19,.13"]
+ edge [color="#6886A3",arrowsize=.65]
+n0 [label="Local images + videos" fillcolor="#15385C",fontcolor="white"]
+n1 [label="Still images" ]
+n2 [label="Frames at segment midpoints\nand start, middle, end" ]
+n3 [label="OpenCV previews" fillcolor="#C8F2E8"]
+n4 [label="Content hash" ]
+n5 [label="Cached caption" ]
+n6 [label="Moondream inference" fillcolor="#C8F2E8"]
+n7 [label="Retry invalid captions" fillcolor="#FFE6B7"]
+n8 [label="Log unresolved preview" fillcolor="#FFE6B7"]
+n9 [label="Merged caption candidates" ]
+n10 [label="Qwen creative prompt" ]
+n0 -> n1 -> n3 -> n4 -> n5 -> n9 -> n10
+n0 -> n2 -> n3
+n4 -> n6 -> n9
+n6 -> n7 -> n8
+n7 -> n9
+}
